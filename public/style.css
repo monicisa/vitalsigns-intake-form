@@ -1,0 +1,11 @@
+/* Elemento */
+body { font-family: sans-serif; display: flex; justify-content: center; background: #f4f4f4; }
+
+/* Clase */
+#patientForm { background: white; padding: 20px; border-radius: 8px; width: 350px; }
+
+/* Combinado */
+#patientForm label { display: block; margin-top: 10px; font-weight: bold; }
+
+/* ID */
+#submitBtn { width: 100%; margin-top: 20px; background: blue; color: white; border: none; padding: 10px; }
